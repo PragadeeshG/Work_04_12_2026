@@ -1,0 +1,18 @@
+create table if not exists archival_metadata_sync_controls_conflict_resolution(
+conflict_resolution_id bigint not null,
+metadata_sync_control_id bigint null,
+metadata_sync_execution_id bigint null,
+record_id varchar(255) null,
+record_name varchar(255) null,
+source_repository_id varchar(255) null,
+target_repository_id varchar(255) null,
+metadata_attribute_name varchar(255) null,
+source_metadata_value varchar(255) null,
+target_metadata_version varchar(255) null,
+conflict_type varchar(255) null,
+conflict_severity varchar(255) null,
+conflict_detection_time varchar(255) null,
+conflict_resolution_strategy varchar(255) null,
+authoritative_repository varchar(255) null,
+resolved_metadata_value varchar(255) null,
+constraint archival_metadata_sync_controls_conflict_resolution_pk primary key(conflict_resolution_id));
